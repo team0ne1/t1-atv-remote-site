@@ -1,6 +1,6 @@
-# T1 ATV Remote Site
+# Remote4ATV Site
 
-Public static site for T1 ATV Remote.
+Public static site for Remote4ATV.
 
 ## Pages
 
@@ -14,4 +14,3 @@ Use these settings:
 - Framework preset: None
 - Build command: leave empty
 - Build output directory: `/`
-
